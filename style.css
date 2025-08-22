@@ -1,0 +1,249 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a1c4fd, #c2e9fb, #d4fc79, #96e6a1);
+  background-size: 500% 500%;
+  animation: gradientBG 18s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 15px;
+  color: #2d3436;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  width: 100%;
+  max-width: 950px;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #222;
+  border-left: 6px solid #6c5ce7;
+  padding-left: 12px;
+}
+
+/* Glassmorphism Card Sections */
+section {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+form input,
+form textarea {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: rgba(255,255,255,0.9);
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 10px rgba(108, 92, 231, 0.4);
+}
+
+form button {
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  color: #fff;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  background: linear-gradient(135deg, #5a4bd1, #8c7ae6);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(92, 75, 209, 0.4);
+}
+
+#formStatus {
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #27ae60;
+}
+
+/* To-Do Section */
+.todo-controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#todoInput {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.9);
+}
+
+#addTaskBtn {
+  background: linear-gradient(135deg, #00b894, #55efc4);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+#addTaskBtn:hover {
+  background: linear-gradient(135deg, #019874, #48dbb0);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 184, 148, 0.4);
+}
+
+/* Task List */
+#todoList {
+  list-style: none;
+  margin-top: 10px;
+}
+
+#todoList li {
+  background: rgba(255,255,255,0.95);
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  border-left: 5px solid transparent;
+}
+
+#todoList li:hover {
+  background: #f5f7fa;
+  border-left: 5px solid #6c5ce7;
+}
+
+.task-text {
+  flex: 1;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  color: #888;
+  font-style: italic;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.task-actions button {
+  border: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.task-actions .done-btn {
+  background: #0984e3;
+  color: #fff;
+}
+
+.task-actions .done-btn:hover {
+  background: #0762a4;
+}
+
+.task-actions .delete-btn {
+  background: #e17055;
+  color: #fff;
+}
+
+.task-actions .delete-btn:hover {
+  background: #c44536;
+}
+
+#emptyState {
+  color: #555;
+  margin-top: 15px;
+  font-style: italic;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .todo-controls {
+    flex-direction: column;
+  }
+
+  #addTaskBtn {
+    width: 100%;
+  }
+
+  form button {
+    width: 100%;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}

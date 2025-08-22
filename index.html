@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Contact Form + To-Do List Demo</h1>
+
+  <!-- Contact Form -->
+  <section>
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <label>Name: <input type="text" id="name" required></label><br>
+      <label>Email: <input type="email" id="email" required></label><br>
+      <label>Message:<br><textarea id="message" required></textarea></label><br>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formStatus"></p>
+  </section>
+
+  <!-- To-Do List -->
+  <section>
+    <h2>To-Do List</h2>
+    <input id="todoInput" type="text" placeholder="Add a task">
+    <button id="addTaskBtn">Add</button>
+    <ul id="todoList"></ul>
+    <p id="emptyState">No tasks yet. Add one!</p>
+  </section>
+
+  <!-- link JS at the very bottom -->
+  <script src="script.js"></script>
+</body>
+</html>
